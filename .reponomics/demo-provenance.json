@@ -1,0 +1,32 @@
+{
+  "as_of": "2026-12-04",
+  "dataset_revision": "2026-06-demo-v1",
+  "demo_repository": "reponomics/reponomics-dashboard-demo",
+  "generated_at": "2026-12-04T17:11:24Z",
+  "payload_digest": {
+    "algorithm": "sha256",
+    "byte_count": 217482,
+    "digest": "d7f7090d523160612338474487909cd868ba62603967bb9932599e8e6a4abc32",
+    "excluded_paths": [
+      ".reponomics/demo-provenance.json"
+    ],
+    "file_count": 50,
+    "format": "reponomics-template-tree-v1"
+  },
+  "public_demo_key_sha256": "a2df31d2c41bfd3224291957c0bbf1d2e0bf1bc7d32e5617cac126363cbcf70d",
+  "retained_data_seed": {
+    "aad": "reponomics:retained-artifact:v2:dashboard-data",
+    "byte_count": 163639,
+    "format": "reponomics-encrypted-dashboard-data-v2",
+    "path": "dashboard-data.enc",
+    "sha256": "6f7c1baed2fb51cadf656a33359c6c0043004d76d4372bd400060f86e76bb81a",
+    "source_artifact_name": "generated-demo-dashboard-data",
+    "target_artifact_name": "dashboard-data",
+    "version": 2
+  },
+  "schema_version": 1,
+  "source_commit": "82d9ab0f61ea210840676fea438968eaaf687bf4",
+  "source_repository": "https://github.com/reponomics/reponomics-dashboard-action",
+  "synthetic_data": true,
+  "template_version": "0.20.2"
+}
